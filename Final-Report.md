@@ -14,4 +14,4 @@ The solenoids that I sourced were 5 newton solenoids. According to my calculatio
 
 Additionally, using solenoids means that the user cannot control the ball with the flippers outside of launching them. This is because solenoid actuators do not allow for continuous actuation i.e. it can only work in short bursts. This is fine for launching a ball, but is not conducive to optimal play.
 
-//insert photo
+![](https://github.com/vannescc/ECE484_Flippers_Plunger/blob/main/Solenoid%20wiring.JPG)
