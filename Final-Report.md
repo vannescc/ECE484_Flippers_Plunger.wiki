@@ -4,7 +4,7 @@
 
 The flippers were designed to be driven with a solenoid actuator. Ultimately, the solenoids were not quite powerful enough to play the game, but otherwise the flippers were functional. The solenoids were all wired in parallel with each other and in series with a button for each.
 
-![]("C:\Users\22cva\OneDrive\Documents\ECE484\Solenoid circuit.png")
+![](https://github.com/vannescc/ECE484_Flippers_Plunger/blob/main/Solenoid%20circuit.png)
 
 The flippers and plunger were not designed to be connected to a microcontroller and are purely analog with no logic. As such, there is no source code for this individual portion.
 
